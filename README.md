@@ -7,7 +7,7 @@ Pure black OLED Discord theme with a neon accent that loops through the rainbow.
 Paste this into QuickCSS:
 
 ```css
-@import url("https://cdn.jsdelivr.net/gh/OWNER/oled-rainbow-theme@main/oled-rainbow.theme.css");
+@import url("https://cdn.jsdelivr.net/gh/onlyjoeee/oled-rainbow-theme@main/oled-rainbow.theme.css");
 ```
 
 To change the speed, add this under the import (18s is the default, lower is faster):
