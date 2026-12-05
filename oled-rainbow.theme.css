@@ -1,0 +1,82 @@
+/**
+ * @name OLED Rainbow
+ * @author jc
+ * @version 1.0.0
+ * @description Pure black OLED; the neon accent, icons, links and borders loop through the rainbow together.
+ * For full-CSS clients (Endcord, Vencord, BetterDiscord, Vesktop). Change 18s to speed it up or slow it down.
+ */
+
+@property --rb {
+  syntax: "<angle>";
+  inherits: true;
+  initial-value: 0deg;
+}
+@keyframes oled-rainbow { to { --rb: 360deg; } }
+:root { animation: oled-rainbow 18s linear infinite; }
+
+:root, .theme-dark, .theme-darker, .theme-midnight {
+  --accent-color: hsl(calc(var(--rb) + 0deg) 100% 55%) !important;
+  --brand-experiment: hsl(calc(var(--rb) + 0deg) 100% 55%) !important;
+  --brand-500: hsl(calc(var(--rb) + 0deg) 100% 55%) !important;
+  --brand-560: hsl(calc(var(--rb) + 0deg) 100% 49%) !important;
+  --brand-600: hsl(calc(var(--rb) + 0deg) 100% 44%) !important;
+  --text-link: hsl(calc(var(--rb) + 0deg) 100% 70%) !important;
+  --bg-tertiary: #000000 !important;
+  --background-tertiary: #000000 !important;
+  --background-base-lowest: #000000 !important;
+  --bg-secondary: #000000 !important;
+  --background-secondary: #000000 !important;
+  --background-base-lower: #000000 !important;
+  --background-secondary-alt: #050505 !important;
+  --background-base-low: #050505 !important;
+  --bg-primary: #000000 !important;
+  --background-primary: #000000 !important;
+  --background-base-primary: #000000 !important;
+  --chat-background-default: #000000 !important;
+  --bg-elevated: hsl(calc(var(--rb) + 0deg) 30% 4.5%) !important;
+  --background-floating: hsl(calc(var(--rb) + 0deg) 30% 4.5%) !important;
+  --background-surface-high: hsl(calc(var(--rb) + 0deg) 30% 4.5%) !important;
+  --background-surface-higher: hsl(calc(var(--rb) + 0deg) 30% 6%) !important;
+  --background-surface-highest: hsl(calc(var(--rb) + 0deg) 30% 8%) !important;
+  --modal-background: #050505 !important;
+  --card-background-default: hsl(calc(var(--rb) + 0deg) 30% 4.5%) !important;
+  --input-background-default: hsl(calc(var(--rb) + 0deg) 25% 4%) !important;
+  --channeltextarea-background: hsl(calc(var(--rb) + 0deg) 25% 4%) !important;
+  --chat-input-container-background: hsl(calc(var(--rb) + 0deg) 25% 4%) !important;
+  --background-modifier-hover: hsl(calc(var(--rb) + 0deg) 30% 5.5%) !important;
+  --background-modifier-active: hsl(calc(var(--rb) + 0deg) 35% 8%) !important;
+  --background-modifier-selected: hsl(calc(var(--rb) + 0deg) 100% 12%) !important;
+  --background-mod-subtle: #050505 !important;
+  --background-mod-normal: hsl(calc(var(--rb) + 0deg) 30% 5.5%) !important;
+  --background-mod-strong: hsl(calc(var(--rb) + 0deg) 35% 8%) !important;
+  --text-normal: hsl(calc(var(--rb) + 0deg) 25% 94%) !important;
+  --text-default: hsl(calc(var(--rb) + 0deg) 25% 94%) !important;
+  --text-strong: #ffffff !important;
+  --text-muted: hsl(calc(var(--rb) + 0deg) 30% 68%) !important;
+  --text-secondary: hsl(calc(var(--rb) + 0deg) 20% 68%) !important;
+  --channels-default: hsl(calc(var(--rb) + 0deg) 20% 68%) !important;
+  --interactive-text-default: hsl(calc(var(--rb) + 0deg) 70% 78%) !important;
+  --interactive-text-hover: #ffffff !important;
+  --interactive-text-active: #ffffff !important;
+  --interactive-text-muted: hsl(calc(var(--rb) + 0deg) 40% 50%) !important;
+  --header-secondary: hsl(calc(var(--rb) + 0deg) 50% 80%) !important;
+  --interactive-normal: hsl(calc(var(--rb) + 0deg) 70% 78%) !important;
+  --interactive-hover: hsl(calc(var(--rb) + 0deg) 100% 88%) !important;
+  --interactive-active: #ffffff !important;
+  --interactive-muted: hsl(calc(var(--rb) + 0deg) 40% 50%) !important;
+  --channel-icon: hsl(calc(var(--rb) + 0deg) 60% 70%) !important;
+  --header-primary: hsl(calc(var(--rb) + 0deg) 60% 92%) !important;
+  --icon-default: hsl(calc(var(--rb) + 0deg) 70% 78%) !important;
+  --icon-secondary: hsl(calc(var(--rb) + 0deg) 55% 68%) !important;
+  --icon-strong: hsl(calc(var(--rb) + 0deg) 90% 88%) !important;
+  --icon-muted: hsl(calc(var(--rb) + 0deg) 40% 50%) !important;
+  --text-brand: hsl(calc(var(--rb) + 0deg) 100% 55%) !important;
+  --control-brand-foreground: hsl(calc(var(--rb) + 0deg) 100% 55%) !important;
+  --control-brand-foreground-new: hsl(calc(var(--rb) + 0deg) 100% 55%) !important;
+  --scrollbar-thin-thumb: hsl(calc(var(--rb) + 0deg) 80% 30%) !important;
+  --scrollbar-auto-thumb: hsl(calc(var(--rb) + 0deg) 80% 30%) !important;
+  --scrollbar-auto-track: #050505 !important;
+  --ui-border-color: hsl(calc(var(--rb) + 0deg) 60% 14%) !important;
+  --border-subtle: hsl(calc(var(--rb) + 0deg) 60% 14%) !important;
+  --background-modifier-accent: hsl(calc(var(--rb) + 0deg) 60% 14%) !important;
+}

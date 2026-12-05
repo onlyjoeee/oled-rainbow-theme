@@ -1,0 +1,74 @@
+/**
+ * @name OLED Neon (Phoenix QuickCSS)
+ * @author jc
+ * @version 1.0.0
+ * @description Pure black OLED with a neon pink accent. Static colour; the rainbow-oled plugin makes it cycle.
+ */
+
+/* @mode dark */
+:root, .theme-dark, .theme-darker, .theme-midnight {
+  --accent-color: #ff1ac6 !important;
+  --brand-experiment: #ff1ac6 !important;
+  --brand-500: #ff1ac6 !important;
+  --brand-560: #fa00bb !important;
+  --brand-600: #e000a8 !important;
+  --text-link: #ff66d9 !important;
+  --bg-tertiary: #000000 !important;
+  --background-tertiary: #000000 !important;
+  --background-base-lowest: #000000 !important;
+  --bg-secondary: #000000 !important;
+  --background-secondary: #000000 !important;
+  --background-base-lower: #000000 !important;
+  --background-secondary-alt: #050505 !important;
+  --background-base-low: #050505 !important;
+  --bg-primary: #000000 !important;
+  --background-primary: #000000 !important;
+  --background-base-primary: #000000 !important;
+  --chat-background-default: #000000 !important;
+  --bg-elevated: #0f080d !important;
+  --background-floating: #0f080d !important;
+  --background-surface-high: #0f080d !important;
+  --background-surface-higher: #140b12 !important;
+  --background-surface-highest: #1b0e17 !important;
+  --modal-background: #050505 !important;
+  --card-background-default: #0f080d !important;
+  --input-background-default: #0d080b !important;
+  --channeltextarea-background: #0d080b !important;
+  --chat-input-container-background: #0d080b !important;
+  --background-modifier-hover: #120a10 !important;
+  --background-modifier-active: #1c0d18 !important;
+  --background-modifier-selected: #3d002e !important;
+  --background-mod-subtle: #050505 !important;
+  --background-mod-normal: #120a10 !important;
+  --background-mod-strong: #1c0d18 !important;
+  --text-normal: #f4ecf2 !important;
+  --text-default: #f4ecf2 !important;
+  --text-strong: #ffffff !important;
+  --text-muted: #c695ba !important;
+  --text-secondary: #be9db6 !important;
+  --channels-default: #be9db6 !important;
+  --interactive-text-default: #eea0db !important;
+  --interactive-text-hover: #ffffff !important;
+  --interactive-text-active: #ffffff !important;
+  --interactive-text-muted: #b34d99 !important;
+  --header-secondary: #e6b3d9 !important;
+  --interactive-normal: #eea0db !important;
+  --interactive-hover: #ffc2f0 !important;
+  --interactive-active: #ffffff !important;
+  --interactive-muted: #b34d99 !important;
+  --channel-icon: #e085c9 !important;
+  --header-primary: #f7def1 !important;
+  --icon-default: #eea0db !important;
+  --icon-secondary: #da81c4 !important;
+  --icon-strong: #fcc5ee !important;
+  --icon-muted: #b34d99 !important;
+  --text-brand: #ff1ac6 !important;
+  --control-brand-foreground: #ff1ac6 !important;
+  --control-brand-foreground-new: #ff1ac6 !important;
+  --scrollbar-thin-thumb: #8a0f6b !important;
+  --scrollbar-auto-thumb: #8a0f6b !important;
+  --scrollbar-auto-track: #050505 !important;
+  --ui-border-color: #390e2e !important;
+  --border-subtle: #390e2e !important;
+  --background-modifier-accent: #390e2e !important;
+}
